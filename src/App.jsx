@@ -346,7 +346,7 @@ export default function App() {
   const [mirrorWebcam, setMirrorWebcam] = useState(true);
   const [showGridStroke, setShowGridStroke] = useState(false);
   const [bgTone, setBgTone] = useState(8);
-  const [colorMode, setColorMode] = useState("bw");
+  const [colorMode, setColorMode] = useState("rgb");
   const [shape, setShape] = useState("circle");
   const [saturation, setSaturation] = useState(1.15);
   const [showGrain, setShowGrain] = useState(false);
@@ -360,7 +360,7 @@ export default function App() {
     invert: false,
     showGridStroke: false,
     bgTone: 8,
-    colorMode: "bw",
+    colorMode: "rgb",
     shape: "circle",
     saturation: 1.15,
     showGrain: false,
@@ -665,7 +665,7 @@ export default function App() {
     setContrast(1.15);
     setGamma(1.15);
     setInvert(false);
-    setColorMode("bw");
+    setColorMode("rgb");
     setShape("circle");
     setBgTone(8);
     setMirrorWebcam(true);
